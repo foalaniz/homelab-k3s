@@ -101,10 +101,6 @@ data:
             icon: prowlarr
 
     - Productivity & Tools:
-        - N8N:
-            href: http://n8n.homelab.local 
-            description: Workflow Automation
-            icon: n8n
         - Karakeep:
             href: http://karakeep.homelab.local
             description: RSS & Readlater

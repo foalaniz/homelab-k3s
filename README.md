@@ -47,7 +47,6 @@ This homelab runs a variety of self-hosted applications, all managed by ArgoCD. 
 | **Bazarr** | Subtitle management                | `media-stack`  | `bazarr.homelab.local`            |
 | **Prowlarr** | Indexer manager for \*arr stack    | `media-stack`  | `prowlarr.homelab.local`          |
 | **Seerr** | Request management for media (ex Overseerr) | `media-stack`  | `requests.homelab.local`          |
-| **n8n** | Workflow automation                | `n8n`          | `n8n.homelab.local`               |
 | **Karakeep** | A self-hosted RSS reader           | `media-stack`  | `karakeep.homelab.local`               |
 | **Traefik Dashboard** | Traefik's dashboard              | `traefik-system`| `traefik.homelab.local`           |
 
