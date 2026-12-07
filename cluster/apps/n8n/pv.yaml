@@ -1,0 +1,15 @@
+# Volumen fijo con los datos que ya tenía n8n en TrueNAS (antes un PV dinámico).
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  name: n8n-config-pv
+spec:
+  capacity:
+    storage: 1Gi
+  accessModes:
+    - ReadWriteOnce
+  persistentVolumeReclaimPolicy: Retain
+  storageClassName: ""
+  nfs:
+    server: 192.168.0.21
+    path: "/mnt/tokyo-3/k8s-data/n8n-n8n-config-pvc-6a3bf83e-63a0-4ad6-88c4-c1336589a291"
