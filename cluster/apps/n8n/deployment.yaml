@@ -17,6 +17,8 @@ spec:
       labels:
         app: n8n
     spec:
+      # Evita que Kubernetes inyecte N8N_PORT=tcp://... (por el Service "n8n"), que n8n rechaza.
+      enableServiceLinks: false
       containers:
         - name: n8n
           image: docker.n8n.io/n8nio/n8n:latest
