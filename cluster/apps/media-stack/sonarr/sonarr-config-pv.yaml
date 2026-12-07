@@ -4,11 +4,11 @@ metadata:
   name: sonarr-config-pv
 spec:
   capacity:
-    storage: 1Gi 
+    storage: 1Gi
   accessModes:
     - ReadWriteOnce
   persistentVolumeReclaimPolicy: Retain
-  storageClassName: nfs-dynamic 
+  storageClassName: ""
   nfs:
-    server: 192.168.0.21    
+    server: 192.168.0.21
     path: "/mnt/tokyo-3/k8s-data/sonarr"

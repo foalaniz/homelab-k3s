@@ -6,7 +6,8 @@ metadata:
 spec:
   accessModes:
     - ReadWriteOnce
-  storageClassName: local-path  # los datos de sonarr viven en el disco local de la VM
+  storageClassName: ""
   resources:
     requests:
       storage: 1Gi
+  volumeName: sonarr-config-pv
