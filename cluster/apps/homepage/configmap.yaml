@@ -79,10 +79,10 @@ data:
             href: http://downloads.homelab.local
             description: Torrent Client
             icon: transmission
-        - Overseerr:
+        - Seerr:
             href: http://requests.homelab.local
             description: Request Client
-            icon: overseerr
+            icon: seerr
         - Sonarr:
             href: http://series.homelab.local
             description: TV Show Management

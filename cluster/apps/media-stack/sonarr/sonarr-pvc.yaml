@@ -6,7 +6,7 @@ metadata:
 spec:
   accessModes:
     - ReadWriteOnce
-  storageClassName: nfs-dynamic
+  storageClassName: local-path  # los datos de sonarr viven en el disco local de la VM
   resources:
     requests:
       storage: 1Gi
