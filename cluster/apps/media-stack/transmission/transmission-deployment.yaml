@@ -27,10 +27,12 @@ spec:
           value: "1000"
         - name: TZ
           value: "America/Mexico_City"
-        # Interfaz web: Flood for Transmission (incluida en la imagen).
-        # Otras opciones: /transmissionic/, /transmission-web-control/, /kettu/, /combustion-release/
+        # Interfaz web: Flood for Transmission v1.0.1 (github.com/johman10/flood-for-transmission).
+        # La imagen ya no incluye interfaces alternativas: Flood está guardado en el volumen
+        # de config (TrueNAS k8s-data/transmission/flood-for-transmission). Para volver a la
+        # interfaz oficial, borrar esta variable.
         - name: TRANSMISSION_WEB_HOME
-          value: "/flood-for-transmission/"
+          value: "/config/flood-for-transmission/"
         - name: TRANSMISSION_DOWNLOAD_DIR
           value: "/media/downloads/complete"
         - name: TRANSMISSION_INCOMPLETE_DIR
