@@ -48,10 +48,7 @@ This homelab runs a variety of self-hosted applications, all managed by ArgoCD. 
 | **Prowlarr** | Indexer manager for \*arr stack    | `media-stack`  | `prowlarr.homelab.local`          |
 | **Overseerr** | Request management for media       | `media-stack`  | `requests.homelab.local`          |
 | **n8n** | Workflow automation                | `n8n`          | `n8n.homelab.local`               |
-| **pgAdmin** | PostgreSQL administration tool     | `database`     | `pgadmin.homelab.local`           |
 | **Karakeep** | A self-hosted RSS reader           | `media-stack`  | `karakeep.homelab.local`               |
-| **Prometheus** | Monitoring and alerting            | `monitoring`   | `prometheus.homelab.local`        |
-| **Grafana** | Visualization and analytics        | `monitoring`   | `grafana.homelab.local`           |
 | **Traefik Dashboard** | Traefik's dashboard              | `traefik-system`| `traefik.homelab.local`           |
 
 ---

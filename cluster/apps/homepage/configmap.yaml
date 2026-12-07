@@ -110,22 +110,6 @@ data:
             description: RSS & Readlater
             icon: hoarder
             
-    - Database:
-        - pgAdmin:
-            href: http://pgadmin.homelab.local
-            description: PostgreSQL Admin
-            icon: pgadmin
-            
-    - Monitoring:
-        - Grafana:
-            href: http://grafana.homelab.local
-            description: Metrics Dashboard
-            icon: grafana
-        - Prometheus:
-            href: http://prometheus.homelab.local
-            description: Metrics Server
-            icon: prometheus
-
   widgets.yaml: |
     - kubernetes:
         cluster:
