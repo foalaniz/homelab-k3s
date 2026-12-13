@@ -43,7 +43,6 @@ This homelab runs a variety of self-hosted applications, all managed by ArgoCD. 
 | **Transmission** | A popular torrent client           | `media-stack`  | `transmission.homelab.local`         |
 | **Sonarr** | TV show management                 | `media-stack`  | `series.homelab.local`            |
 | **Radarr** | Movie management                   | `media-stack`  | `movies.homelab.local`            |
-| **Lidarr** | Music management                   | `media-stack`  | `music.homelab.local`             |
 | **Bazarr** | Subtitle management                | `media-stack`  | `bazarr.homelab.local`            |
 | **Prowlarr** | Indexer manager for \*arr stack    | `media-stack`  | `prowlarr.homelab.local`          |
 | **Seerr** | Request management for media (ex Overseerr) | `media-stack`  | `requests.homelab.local`          |

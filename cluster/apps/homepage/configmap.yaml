@@ -91,10 +91,6 @@ data:
             href: http://movies.homelab.local
             description: Movie Management
             icon: radarr
-        - Lidarr:
-            href: http://music.homelab.local
-            description: Music Management
-            icon: lidarr
         - Prowlarr:
             href: http://prowlarr.homelab.local
             description: Indexer Manager
